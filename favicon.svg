@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#052C57" />
+      <stop offset="100%" stop-color="#011833" />
+    </linearGradient>
+    <linearGradient id="greenGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#00B829" />
+      <stop offset="100%" stop-color="#007A16" />
+    </linearGradient>
+    <linearGradient id="redGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FF3838" />
+      <stop offset="100%" stop-color="#CC0000" />
+    </linearGradient>
+    <linearGradient id="yellowGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFF44F" />
+      <stop offset="100%" stop-color="#E6C300" />
+    </linearGradient>
+    <linearGradient id="blueGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2962FF" />
+      <stop offset="100%" stop-color="#0022CC" />
+    </linearGradient>
+  </defs>
+
+  <!-- Rounded dark navy badge matching #011F3F theme -->
+  <rect x="8" y="8" width="240" height="240" rx="52" fill="url(#bgGrad)" stroke="#FEF2BF" stroke-opacity="0.22" stroke-width="5" />
+
+  <!-- Top-left: Green pad -->
+  <rect x="32" y="32" width="88" height="88" rx="20" fill="url(#greenGrad)" stroke="#000000" stroke-width="9" />
+  <rect x="42" y="40" width="68" height="14" rx="7" fill="#FFFFFF" fill-opacity="0.22" />
+
+  <!-- Top-right: Red pad -->
+  <rect x="136" y="32" width="88" height="88" rx="20" fill="url(#redGrad)" stroke="#000000" stroke-width="9" />
+  <rect x="146" y="40" width="68" height="14" rx="7" fill="#FFFFFF" fill-opacity="0.24" />
+
+  <!-- Bottom-left: Yellow pad -->
+  <rect x="32" y="136" width="88" height="88" rx="20" fill="url(#yellowGrad)" stroke="#000000" stroke-width="9" />
+  <rect x="42" y="144" width="68" height="14" rx="7" fill="#FFFFFF" fill-opacity="0.32" />
+
+  <!-- Bottom-right: Blue pad -->
+  <rect x="136" y="136" width="88" height="88" rx="20" fill="url(#blueGrad)" stroke="#000000" stroke-width="9" />
+  <rect x="146" y="144" width="68" height="14" rx="7" fill="#FFFFFF" fill-opacity="0.24" />
+</svg>

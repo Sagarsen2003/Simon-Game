@@ -1,11 +1,16 @@
 <div align="center">
 
+<img src="./logo.png" alt="Simon Game Logo" width="88" />
+
 # 🎮 Simon Game
 
 **Retro Browser-Based Memory Sequence Game with Audio-Visual Tile Cues, Progressive Level Tracking, and Instant Game-Over Reset**
 
 Built with **HTML5**, **CSS3**, **JavaScript**, and **jQuery** — press any key to begin, memorize each newly appended color flash and tone, repeat the full pattern step-by-step across increasing levels, and recover immediately on a wrong click.
 
+### [Live Demo — Play Simon Game](https://sagarsen2003.github.io/Simon-Game/)
+
+[![Live Site](https://img.shields.io/badge/LIVE_DEMO-Simon_Game-10B981?style=for-the-badge&logo=githubpages&logoColor=white)](https://sagarsen2003.github.io/Simon-Game/)
 [![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
 [![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
 [![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
@@ -19,8 +24,9 @@ Developed by **[Sagar Sengupta](https://github.com/Sagarsen2003)**
 
 ## Demo
 
-### Interactive Gameplay Walkthrough
+### Live Working Site & Gameplay Walkthrough
 
+> **Live Website:** https://sagarsen2003.github.io/Simon-Game/  
 > Live browser capture showing starting the game with a keypress (`Press A Key to Start`), following the Level 1 and Level 2 sequence cues (`fadeOut`/`fadeIn`), clicking tiles with `.pressed` glow feedback, triggering the red `.game-over` alert on a wrong move at Level 3, and restarting cleanly at Level 1.
 
 <div align="center">
@@ -123,6 +129,9 @@ flowchart TD
 
 ```text
 Simon-Game/
+├── .github/
+│   └── workflows/
+│       └── deploy.yml               # GitHub Pages CI/CD deploy workflow
 ├── docs/
 │   ├── demo/
 │   │   └── simon-demo.gif           # Animated gameplay walkthrough (Start -> Level 1-3 -> Game Over -> Restart)
@@ -131,7 +140,11 @@ Simon-Game/
 │       ├── 02-sequence-flash.png    # Level 1 tile cue mid-flash
 │       ├── 03-button-pressed.png    # Level 2 button click with .pressed glow
 │       └── 04-game-over.png         # Game Over red flash & restart prompt
-├── index.html                       # Game markup, 4 color pads, Google Font & jQuery 3.7.1 CDN
+├── favicon.svg                      # Scalable vector browser tab icon (4-pad Simon badge)
+├── favicon.ico                      # Multi-resolution browser tab icon (16×16 & 32×32 ICO)
+├── favicon-32x32.png                # Browser tab icon (32×32 PNG)
+├── logo.png                         # Simon Game 256×256 emblem & Apple touch icon
+├── index.html                       # Game markup, favicon links, 4 color pads, Google Font & jQuery 3.7.1 CDN
 ├── styles.css                       # Navy theme, Press Start 2P heading, pad styling & flash states
 ├── game.js                          # Sequence generator, click handler, sound/animation & checkAnswer() logic
 ├── green.mp3                        # Audio cue for green pad
@@ -145,6 +158,10 @@ Simon-Game/
 ---
 
 ## Getting Started
+
+### Live Deployment
+
+- **Live URL**: [https://sagarsen2003.github.io/Simon-Game/](https://sagarsen2003.github.io/Simon-Game/) (deployed automatically on push to `main` via [deploy.yml](./.github/workflows/deploy.yml))
 
 ### Prerequisites
 
@@ -170,5 +187,6 @@ Then open `http://localhost:8000` in your browser (or open `index.html` directly
 
 **Sagar Sengupta**
 - GitHub: [@Sagarsen2003](https://github.com/Sagarsen2003)
+- Live App: [sagarsen2003.github.io/Simon-Game](https://sagarsen2003.github.io/Simon-Game/)
 
 *Built with HTML5, CSS3, JavaScript, and jQuery.*
